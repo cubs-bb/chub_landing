@@ -14,7 +14,8 @@ dependencies.
     │   └── styles.css         All styles, including responsive breakpoints
     └── images/
         ├── brand/
-        │   └── rabbit.svg     Logo mark, also used as the favicon
+        │   ├── rabbit.svg     Logo mark, also used as the favicon
+        │   └── share.png      Link preview image, 1200 × 630
         └── games/             Showcase covers, 1000 × 750 JPEG (4:3)
             ├── soda-night.jpg
             ├── sugar-tens.jpg
