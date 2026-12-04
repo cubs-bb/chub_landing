@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440" role="img" aria-label="Chubby Bunny Digital rabbit mark">
+  <!-- Silhouette: ear tip top-left, sweeping into the head, nose right, flat base -->
+  <path fill="#000" d="
+    M22,16
+    C170,22 300,72 382,126
+    C452,140 500,170 528,208
+    L560,236
+    C566,258 552,280 530,300
+    C490,332 446,366 440,430
+    L132,430
+    C176,340 246,262 346,196
+    C246,180 128,130 22,16 Z"/>
+  <!-- White swoosh cutting across the body -->
+  <path fill="#fff" d="
+    M112,416
+    C190,322 300,280 420,296
+    C300,304 210,340 112,416 Z"/>
+  <!-- Red eye -->
+  <path fill="#e3202f" d="
+    M432,184
+    C456,182 476,196 488,218
+    C462,216 442,206 432,184 Z"/>
+</svg>
